@@ -1,0 +1,6 @@
+decorator\Document.class
+decorator\SmartDocument.class
+decorator\TimedDocument.class
+decorator\CachedDocument.class
+decorator\AbstractDecorator.class
+decorator\FakeSmartDocument.class
